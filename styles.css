@@ -2449,6 +2449,59 @@ body {
     padding-left: 11pt !important;
   }
 
+  /* PAGE 3 COMPACT BUDGET (4 Tier-01 Projects inside fixed 297mm A4 container) */
+  .pdf-page[data-page="3"] {
+    padding: 13mm 14mm !important;
+  }
+
+  .pdf-page[data-page="3"] .section-header-block {
+    margin-bottom: 6pt !important;
+  }
+
+  .pdf-page[data-page="3"] .showcase-tier-header {
+    padding: 5pt 8pt !important;
+    margin-bottom: 5pt !important;
+  }
+
+  .pdf-page[data-page="3"] .career-tier1-list {
+    gap: 4.5pt !important;
+  }
+
+  .pdf-page[data-page="3"] .career-card {
+    padding: 4.5pt 8pt !important;
+    gap: 2.5pt !important;
+  }
+
+  .pdf-page[data-page="3"] .career-card-title {
+    font-size: 8.2pt !important;
+    line-height: 1.15 !important;
+  }
+
+  .pdf-page[data-page="3"] .career-meta-cell {
+    padding: 2pt 5pt !important;
+  }
+
+  .pdf-page[data-page="3"] .career-meta-val {
+    font-size: 6.8pt !important;
+    line-height: 1.18 !important;
+  }
+
+  .pdf-page[data-page="3"] .showcase-tag {
+    font-size: 6pt !important;
+    padding: 1pt 3.5pt !important;
+  }
+
+  .pdf-page[data-page="3"] .career-bullets {
+    gap: 1.8pt !important;
+    padding-top: 2.5pt !important;
+  }
+
+  .pdf-page[data-page="3"] .career-bullets li {
+    font-size: 6.4pt !important;
+    line-height: 1.2 !important;
+    padding-left: 9pt !important;
+  }
+
   /* PAGE 5: TIER 3 INNOVATION VAULT + REAL-WORLD TELEMETRY RADAR */
   .showcase-vault-grid {
     display: grid !important;

@@ -1,12 +1,13 @@
 project_id,title,slug,category,status,updated_at
+proj-ac-02,Video-as-Code Engine (Remotion),video-as-code-remotion-pipeline,Programmatic Media Infrastructure,Production Live,2025-11-20
 proj-ac-12,Puffy 3D Showroom & Creative Engine,puffy-3d-creative-engine,Interactive Web3D Systems,Production Live,2026-11-20
 proj-ac-08,VibePath Multi-Tab Studio Platform,vibepath-gps-3d-map-pipeline,Geospatial & Video Automation,Production Live,2026-05-14
-proj-ac-02,Video-as-Code Engine (Remotion),video-as-code-remotion-pipeline,Programmatic Media Infrastructure,Production Live,2025-11-20
+proj-legacy-02,Australia Experiences — Tourism Identity,australia-experiences,Brand Identity & Motion Graphics,Archived / Production,2025-08-01
 proj-legacy-01,Hubbis Enterprise Financial Publishing,hubbis,Editorial & Data Visualization,Archived / Production,2025-07-01
 proj-legacy-05,The Growth Agency — Growth Assets,the-growth-agency,Creative Direction & UI/UX,Archived / Production,2018-10-01
+proj-ac-13,New Normal Vegan,new-normal-vegan-editorial,Interactive Editorial & Scrollytelling,Production Live,2026-12-23
 proj-legacy-06,VGS Shop — Retail & Broadcast Commerce,vgs-shop,E-Commerce & Digital Media,Archived / Production,2016-10-01
-proj-ac-11,Enterprise Spatial Computing & CAD Systems,spatial-uiux-tactical-cad-systems,Spatial UI/UX & Tactical CAD,Production Live,2026-11-13
-proj-legacy-02,Australia Experiences — Tourism Identity,australia-experiences,Brand Identity & Motion Graphics,Archived / Production,2025-08-01
-proj-ac-01,Autonomous Cloud Media Pipeline (AI PIM),e2e-ai-image-pim-automation,Autonomous AI Infrastructure,Production Live,2025-10-15
 proj-legacy-03,Project 98,project-98,Product Redirection & Packaging,Archived / Production,2026-09-01
+proj-ac-01,Autonomous Cloud Media Pipeline (AI PIM),e2e-ai-image-pim-automation,Autonomous AI Infrastructure,Production Live,2025-10-15
+proj-ac-11,Enterprise Spatial Computing & CAD Systems,spatial-uiux-tactical-cad-systems,Spatial UI/UX & Tactical CAD,Production Live,2026-11-13
 proj-legacy-04,The Deer Project,the-deer-project,Industrial & Form Design,Archived / Production,2020-10-01

@@ -194,6 +194,29 @@
                 "<strong>Zero Design Drift:</strong> Enforced rigid schema controls, guaranteeing that every generated video strictly adheres to brand guidelines, typography hierarchies, and layout rules.",
                 "<strong>Scalable Cloud Rendering:</strong> Deployed headless containerized rendering on Google Cloud Run, spitting out batches of ready-to-publish 60 FPS video ads in minutes."
               ]
+            },
+            {
+              "id": "proj-new-normal-vegan",
+              "project_label": "PROJECT 04",
+              "timeframe": "2026",
+              "title": "NEW NORMAL VEGAN — BOTANICAL NOIR EDITORIAL",
+              "role": "Product Designer & Creative Technologist",
+              "entity": "Independent / Artificial Craft Lab",
+              "stack": [
+                "Next.js 15",
+                "React 19",
+                "Framer Motion",
+                "Tailwind CSS v4",
+                "Cloudflare R2",
+                "EN/VI/CN"
+              ],
+              "live_url": "https://new-normal-vegan.thuyvux.site/",
+              "case_url": "https://thuy-vu-designer.framer.website/work/new-normal-vegan-editorial",
+              "bullets": [
+                "<strong>4-Season Interactive Scrollytelling:</strong> Designed and built a 150-hour Botanical Noir culinary monograph featuring sub-pixel scroll choreography, a 92-dish filterable recipe drawer, and Field Notes stories.",
+                "<strong>Archive &amp; Performance Engineering:</strong> Distilled 1,072 raw photos into 92 dark-canvas WebP studies via an automated CLI pipeline, cut 208 MB of bundle bloat, and engineered viewport-isolated SeasonalChambers to prevent mobile GPU bottlenecks.",
+                "<strong>Trilingual Editorial Precision:</strong> Implemented EN / VI / CN localization using Noto Serif SC and Intl.Segmenter('zh-CN') for clean typographic scroll animations."
+              ]
             }
           ]
         },
@@ -673,6 +696,29 @@
                 "<strong>Đóng gói Hàng loạt:</strong> Thay thế việc kéo timeline After Effects thủ công bằng các React component điều khiển bằng code từ dữ liệu bảng tính.",
                 "<strong>Triệt tiêu Sai lệch Thiết kế:</strong> Thực thi kiểm soát schema nghiêm ngặt, đảm bảo mỗi video sinh ra luôn tuân thủ chuẩn thương hiệu, phân cấp typography và bố cục.",
                 "<strong>Render Đám mây Khả mở:</strong> Triển khai cụm render headless không máy chủ trên Google Cloud Run, xuất hàng loạt video quảng cáo 60 FPS sẵn sàng phát hành trong vài phút."
+              ]
+            },
+            {
+              "id": "proj-new-normal-vegan",
+              "project_label": "DỰ ÁN 04",
+              "timeframe": "2026",
+              "title": "NEW NORMAL VEGAN — BOTANICAL NOIR EDITORIAL",
+              "role": "Product Designer & Creative Technologist",
+              "entity": "Độc lập / Artificial Craft Lab",
+              "stack": [
+                "Next.js 15",
+                "React 19",
+                "Framer Motion",
+                "Tailwind CSS v4",
+                "Cloudflare R2",
+                "EN/VI/CN"
+              ],
+              "live_url": "https://new-normal-vegan.thuyvux.site/",
+              "case_url": "https://thuy-vu-designer.framer.website/work/new-normal-vegan-editorial",
+              "bullets": [
+                "<strong>Kể chuyện Cuộn 4 Mùa Tương tác:</strong> Thiết kế và xây dựng ấn phẩm ẩm thực Botanical Noir 150 giờ với hoạt ảnh cuộn sub-pixel, ngăn kéo 92 công thức có bộ lọc và chuyên mục Field Notes.",
+                "<strong>Kỹ thuật Lưu trữ &amp; Hiệu năng:</strong> Chắt lọc 1.072 ảnh gốc thành 92 bộ ảnh WebP nền tối qua CLI tự động, cắt giảm 208 MB dung lượng bundle và thiết kế SeasonalChamber cách ly viewport để tránh quá tải GPU di động.",
+                "<strong>Đa ngôn ngữ Chuẩn Editorial:</strong> Tích hợp bản địa hóa EN / VI / CN sử dụng Noto Serif SC và Intl.Segmenter('zh-CN') để tách dòng tiêu đề tiếng Trung mượt mà khi cuộn."
               ]
             }
           ]
