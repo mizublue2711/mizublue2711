@@ -14,10 +14,10 @@
       "telemetry": "SYSTEM // IDENTIFIER // 2026.V3",
       "name": "THUY VU",
       "full_name": "Vu Thu Thuy",
-      "role": "SENIOR MULTIMEDIA DESIGNER & CREATIVE AUTOMATION ENGINEER",
-      "specializations": "Brand Identity • Editorial Publishing & Packaging • Motion Ads • Design Automation",
+      "role": "SENIOR DESIGN ENGINEER // CREATIVE SYSTEMS & AUTOMATION",
+      "specializations": "Digital Products & WebGL • Automated Graphic, Motion & UI Pipelines • Python / AI Workflows",
       "experience_badge": "9+ YEARS EXP // SINCE 2016",
-      "summary": "Senior Multimedia Designer with 9+ years of hands-on execution across 500+ financial publications, 100+ e-commerce landing pages, and 200+ short-form video ads. Combines graphic design precision with Python, n8n, Dify, Remotion, and WebGL to automate creative pipelines, slashing processing latency by 98% and eliminating cloud rendering fees.",
+      "summary": "9+ years turning high-volume design and media production (500+ financial publications, 100+ e-commerce landers, 200+ motion ads) into repeatable, automated systems. Before AI, I standardized master grids, modular templates, and batch workflows to hit strict 4-hour and multi-year enterprise SLAs; today, I encode those same patterns into Python scripts, n8n/Dify modular AI pipelines, Remotion Video-as-Code, and 60 FPS WebGL—cutting asset latency by 98% and eliminating cloud render costs.",
       "cta_portfolio": "FRAMER PORTFOLIO",
       "cta_platform": "ARTIFICIAL CRAFT",
       "cta_contact": "TRANSMIT MESSAGE"
@@ -219,75 +219,73 @@
             "id": "client-hubbis",
             "timeframe": "2018 – 2025 // 5+ YEARS",
             "title": "HUBBIS (HONG KONG)",
-            "role": "Senior Publishing & Editorial Designer (Enterprise Retainer)",
-            "domain": "Wealth Management Publishing & Financial Infographics",
+            "role": "Senior Publishing & Editorial Systems Designer (Enterprise Retainer)",
+            "domain": "High-Volume Financial Publishing & 0-Code Web Reader",
             "stack": [
-              "Adobe InDesign (Master Grid)",
-              "Pre-press Color Management",
-              "0-Code Digital Flipbook"
+              "Master Grid Systems",
+              "Batch Publishing Workflows",
+              "0-Code Digital Flipbook (JSON)"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/hubbis",
             "bullets": [
-              "<strong>500+ Financial Journals &amp; Data Infographics:</strong> Synthesized dense, unstructured private wealth management data and macroeconomic reports into 500+ publication-grade print journals and digital assets across 5+ consecutive years.",
-              "<strong>Zero-Error Pre-Press Calibration:</strong> Enforced strict Swiss typographic grid alignments and certified CMYK/Pantone pre-press standards, eliminating misprints across large-format offset runs.",
-              "<strong>0-Code Digital Flipbook Engine:</strong> Architected a lightweight, JSON-driven web reader enabling instant browser-based interactive publication distribution without forcing heavy PDF downloads."
+              "<strong>Pattern-Driven Production (500+ Journals):</strong> Distilled recurring layouts across complex wealth management reports and macro infographics into reusable master grids, sustaining high-volume output across 5+ consecutive years.",
+              "<strong>Deterministic Pre-Press QA:</strong> Enforced strict Swiss typographic rules and standardized production specs across large-format print runs to eliminate layout drift and misprints.",
+              "<strong>0-Code Digital Flipbook Engine:</strong> Architected a lightweight, JSON-driven web reader enabling instant interactive publication distribution directly in browser without heavy PDF exports."
             ]
           },
           {
             "id": "client-growth-agency",
             "timeframe": "2016 – 2024 // MULTI-YEAR",
             "title": "THE GROWTH AGENCY (AUSTRALIA)",
-            "role": "Creative Lead & Offshore Production Coordinator",
-            "domain": "Performance Marketing, Brand Identity & Acquisition Landers",
+            "role": "Creative Lead & Offshore Production Systems Coordinator",
+            "domain": "Design Systems, Creative Ops & Conversion Funnels",
             "stack": [
-              "Brand Strategy",
               "Figma Design Systems",
+              "Offshore SOPs & Batching",
               "Conversion UI/UX",
-              "Campaign Direction"
+              "Python Automation"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/the-growth-agency",
             "bullets": [
-              "<strong>Full-Funnel Brand Direction:</strong> Directed 30+ brand identities, design systems, and cross-channel campaign kits for enterprise clients across Australian and UK markets.",
-              "<strong>Offshore Operations Leadership:</strong> Coordinated an agile design production squad in Ho Chi Minh City, delivering assets under tight agency SLA sprint cadences.",
-              "<strong>High-Conversion Landing Pages:</strong> Designed performance-engineered conversion funnels and marketing collateral tightly coupled with paid ad channels."
+              "<strong>Modular Brand &amp; Design Systems:</strong> Directed 30+ brand identities, component libraries, and cross-channel campaign kits engineered for rapid asset reuse across Australian and UK markets.",
+              "<strong>Offshore Creative Ops &amp; Batching:</strong> Coordinated an agile Ho Chi Minh City production squad using structured remote workflows and custom Python batch-processing scripts to hit tight agency sprint SLAs.",
+              "<strong>Performance-Engineered Landers:</strong> Built high-converting acquisition funnels and modular marketing collateral tightly coupled with paid ad channels."
             ]
           },
           {
             "id": "client-vgs-shop",
             "timeframe": "2016 – 2020 // MULTI-YEAR",
             "title": "VGS SHOP (HOMESHOPPING & E-COMMERCE)",
-            "role": "Senior E-Commerce & Broadcast Motion Designer",
-            "domain": "Broadcast Homeshopping & High-Volume Digital Commerce",
+            "role": "Senior E-Commerce UI & Broadcast Systems Designer",
+            "domain": "High-Volume Digital Commerce & Broadcast Pipelines",
             "stack": [
-              "Broadcast Motion Graphics",
-              "After Effects",
-              "Packaging Standards",
-              "E-Commerce UI"
+              "Modular E-Commerce UI",
+              "Broadcast Motion Templates",
+              "Multi-SKU Packaging Specs"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/vgs-shop",
             "bullets": [
-              "<strong>100+ High-Converting E-Commerce Landers:</strong> Designed and launched over 100 conversion-focused web layouts (vgsshop.vn), driving up to a documented 30% increase in campaign sales volumes.",
-              "<strong>TV Broadcast Motion Graphics:</strong> Produced on-air promotional motion graphics, commercial TV lower-thirds, and broadcast sales packages under daily live-production deadlines.",
-              "<strong>High-Volume Retail Packaging:</strong> Standardized multi-SKU retail packaging die-cuts, print finishes, and physical box guidelines for diverse consumer product lines."
+              "<strong>100+ Conversion-Focused Landers:</strong> Standardized reusable web layout patterns across 100+ e-commerce pages (vgsshop.vn), contributing to a documented 30% lift in campaign sales volume.",
+              "<strong>Templated Broadcast Motion Packages:</strong> Delivered daily on-air promotional graphics and commercial TV lower-thirds under strict live-broadcast deadlines using modular motion structures.",
+              "<strong>Multi-SKU Packaging Standardization:</strong> Unified structural dielines, print specs, and physical box guidelines across diverse consumer product lines."
             ]
           },
           {
             "id": "client-australia-experiences",
             "timeframe": "AUG 2025 – DEC 2025",
             "title": "AUSTRALIA EXPERIENCES",
-            "role": "Motion Graphics Designer & Visual Identity Specialist (Contract)",
-            "domain": "Experiential Tourism & Rapid Social Content Engine",
+            "role": "Motion Systems & Brand Identity Specialist (Contract)",
+            "domain": "Rapid Social Content Engine & Hospitality Branding",
             "stack": [
-              "DaVinci Resolve",
-              "After Effects",
-              "CapCut Studio",
-              "Social Brand Architecture"
+              "Modular Motion Templates",
+              "Asset Triage Pipelines",
+              "DaVinci Resolve & After Effects"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/australia-experiences",
             "bullets": [
-              "<strong>End-to-End Tourism Brand Identity:</strong> Established contemporary visual identities, color palettes, and social media layout systems from the ground up for Sydney-based hospitality businesses.",
-              "<strong>Rapid 4-Hour Motion Turnarounds:</strong> Ingested 2GB–10GB of raw multi-camera footage per project to cut, color-grade, and export dynamic short-form social videos within strict 4-hour delivery windows.",
-              "<strong>Hybrid Post-Production Workflow:</strong> Integrated DaVinci Resolve (color grading), After Effects (motion typography), and CapCut (kinetic pacing) to maximize engagement across TikTok, Instagram, and YouTube."
+              "<strong>4-Hour Template-Driven Turnarounds:</strong> Ingested 2GB–10GB of raw multi-camera footage per project using structured asset sorting and pre-built modular templates to ship finished social videos within strict 4-hour windows.",
+              "<strong>Scalable Social Brand Systems:</strong> Built modern visual identities, color tokens, and reusable social layout grids from scratch for Sydney-based hospitality businesses.",
+              "<strong>Hybrid Speed-First Post-Production:</strong> Combined DaVinci Resolve color pipelines, After Effects motion typography templates, and rapid pacing workflows across TikTok, Instagram, and YouTube."
             ]
           }
         ]
@@ -517,10 +515,10 @@
       "telemetry": "HỆ THỐNG // ĐỊNH DANH // 2026.V3",
       "name": "VŨ THU THỦY",
       "full_name": "Vũ Thu Thủy (Thuy Vu)",
-      "role": "SENIOR MULTIMEDIA DESIGNER & CREATIVE AUTOMATION ENGINEER",
-      "specializations": "Thiết kế thương hiệu • Bao bì xuất bản • Đồ họa chuyển động (Motion Ads) • Tự động hóa thiết kế",
+      "role": "KIẾN TRÚC SƯ HỆ THỐNG SÁNG TẠO & TỰ ĐỘNG HÓA",
+      "specializations": "Hệ thống Thiết kế Mô-đun • Quy trình Template & Batch • Pipeline Python / AI (n8n, Dify) • Video-as-Code & WebGL",
       "experience_badge": "9+ NĂM KINH NGHIỆM // TỪ 2016",
-      "summary": "9+ năm kinh nghiệm sản xuất hình ảnh đa phương tiện, xử lý hơn 500 ấn phẩm báo cáo tài chính, 100+ landing page e-commerce và 200+ video quảng cáo ngắn. Kết hợp tư duy đồ họa chính xác với lập trình Python, n8n, Dify, Remotion và WebGL để tự động hóa luồng làm việc, rút ngắn 60% thời gian xử lý dữ liệu và cắt giảm chi phí vận hành.",
+      "summary": "9+ năm biến hoạt động sản xuất đồ họa và media khối lượng lớn (500+ ấn phẩm tài chính, 100+ landing page TMĐT, 200+ video quảng cáo) thành các hệ thống vận hành lặp lại ổn định. Từ giai đoạn chuẩn hóa master grid, bộ khung mẫu và xử lý hàng loạt trước khi có AI, đến việc đóng gói các quy luật đó thành script Python, pipeline AI mô-đun (n8n/Dify), Remotion Video-as-Code và WebGL 60 FPS—rút ngắn 98% độ trễ xử lý tài nguyên và triệt tiêu chi phí render cloud.",
       "cta_portfolio": "XEM FRAMER PORTFOLIO",
       "cta_platform": "HỆ THỐNG ARTIFICIAL CRAFT",
       "cta_contact": "GỬI YÊU CẦU LIÊN HỆ"
@@ -555,10 +553,10 @@
           "desc": "Dựng video ngắn tốc độ cao (khung thời gian 4 tiếng/video), 70% có nhạc nền sản xuất riêng."
         },
         {
-          "val": "-60%",
-          "unit": "THỜI GIAN PIM",
+          "val": "-98%",
+          "unit": "ĐỘ TRỄ PIM",
           "label": "Pipeline AI Xử lý Ảnh",
-          "desc": "Tự động hóa quy trình quản lý ảnh sản phẩm AI từ 5-10 phút xuống còn 2-3 phút mỗi tài nguyên."
+          "desc": "Tự động hóa quy trình quản lý ảnh sản phẩm AI, rút ngắn từ 3–5 phút xuống còn 1–3 giây mỗi tài nguyên."
         },
         {
           "val": "$0.00",
@@ -722,75 +720,73 @@
             "id": "client-hubbis",
             "timeframe": "2018 – 2025 // 5+ NĂM",
             "title": "HUBBIS (HONG KONG)",
-            "role": "Senior Publishing & Editorial Designer (Đối tác Doanh nghiệp)",
-            "domain": "Xuất bản Quản lý Tài sản & Infographic Tài chính",
+            "role": "Senior Designer Hệ thống Xuất bản & Biên tập (Đối tác Doanh nghiệp)",
+            "domain": "Xuất bản Tài chính Khối lượng lớn & Trình đọc Web 0-Code",
             "stack": [
-              "Adobe InDesign (Master Grid)",
-              "Pre-press Color Management",
-              "0-Code Digital Flipbook"
+              "Hệ thống Master Grid",
+              "Quy trình Xuất bản Hàng loạt",
+              "Flipbook Số 0-Code (JSON)"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/hubbis",
             "bullets": [
-              "<strong>500+ Tạp chí Tài chính &amp; Infographic Dữ liệu:</strong> Chuyển hóa dữ liệu quản lý tài sản tư nhân phức tạp và báo cáo kinh tế vĩ mô thành hơn 500 ấn phẩm in và tài sản số chuẩn xuất bản suốt 5+ năm liên tiếp.",
-              "<strong>Kiểm chuẩn Pre-Press Không Sai sót:</strong> Áp dụng kỷ luật hệ lưới Swiss typography và quy chuẩn quản lý màu CMYK/Pantone nghiêm ngặt, loại bỏ lỗi in ấn trên các bản in offset khổ lớn.",
-              "<strong>Động cơ Flipbook Số 0-Code:</strong> Kiến trúc hóa trình đọc web gọn nhẹ chạy bằng JSON cho phép phát hành ấn phẩm tương tác tức thì trên trình duyệt mà không cần tải file PDF nặng."
+              "<strong>Hệ thống hóa Sản xuất (500+ Ấn phẩm):</strong> Chuẩn hóa các mẫu bố cục lặp lại từ dữ liệu quản lý tài sản và biểu đồ kinh tế vĩ mô thành bộ Master Grid tái sử dụng suốt 5+ năm liên tiếp.",
+              "<strong>Kiểm chuẩn Xuất bản Tất định:</strong> Áp dụng kỷ luật hệ lưới Swiss typography và quy chuẩn kỹ thuật nghiêm ngặt để triệt tiêu sai lệch dàn trang và lỗi in ấn trên các ấn phẩm khổ lớn.",
+              "<strong>Động cơ Flipbook Số 0-Code:</strong> Kiến trúc hóa trình đọc web gọn nhẹ chạy bằng JSON, giúp phát hành ấn phẩm tương tác tức thì trên trình duyệt mà không cần xuất file PDF nặng."
             ]
           },
           {
             "id": "client-growth-agency",
             "timeframe": "2016 – 2024 // NHIỀU NĂM",
             "title": "THE GROWTH AGENCY (AUSTRALIA)",
-            "role": "Creative Lead & Điều phối Sản xuất Offshore",
-            "domain": "Performance Marketing, Nhận diện Thương hiệu & Landing Page Chuyển đổi",
+            "role": "Creative Lead & Điều phối Hệ thống Sản xuất Offshore",
+            "domain": "Design System, Creative Ops & Phễu Chuyển đổi",
             "stack": [
-              "Brand Strategy",
               "Figma Design Systems",
+              "SOP & Batching Offshore",
               "Conversion UI/UX",
-              "Campaign Direction"
+              "Python Automation"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/the-growth-agency",
             "bullets": [
-              "<strong>Chỉ đạo Thương hiệu Toàn phễu:</strong> Dẫn dắt thiết kế hơn 30 bộ nhận diện thương hiệu, hệ thống design system và bộ tài nguyên chiến dịch đa kênh cho khách hàng doanh nghiệp tại Úc và Anh.",
-              "<strong>Điều hành Đội ngũ Sản xuất Offshore:</strong> Điều phối nhóm thiết kế linh hoạt tại TP. Hồ Chí Minh, đảm bảo bàn giao đúng nhịp sprint SLA khắt khe của agency.",
-              "<strong>Landing Page Tối ưu Chuyển đổi:</strong> Thiết kế các phễu chuyển đổi và ấn phẩm marketing hiệu suất cao gắn kết trực tiếp với các kênh quảng cáo trả phí."
+              "<strong>Hệ thống Nhận diện &amp; Design System Mô-đun:</strong> Dẫn dắt hơn 30 bộ nhận diện thương hiệu, thư viện component và bộ tài nguyên đa kênh tối ưu cho việc tái sử dụng nhanh tại thị trường Úc và Anh.",
+              "<strong>Vận hành Creative Ops &amp; Xử lý Hàng loạt:</strong> Điều phối đội ngũ sản xuất tại TP.HCM theo quy trình SOP từ xa kết hợp các script Python tự động xử lý file hàng loạt để đáp ứng đúng SLA sprint khắt khe của agency.",
+              "<strong>Hệ thống Landing Page Chuyển đổi:</strong> Thiết kế các phễu chuyển đổi và tài nguyên chiến dịch dạng mô-đun gắn kết trực tiếp với các kênh quảng cáo trả phí."
             ]
           },
           {
             "id": "client-vgs-shop",
             "timeframe": "2016 – 2020 // NHIỀU NĂM",
             "title": "VGS SHOP (HOMESHOPPING & E-COMMERCE)",
-            "role": "Senior Designer TMĐT & Đồ họa Chuyển động Truyền hình",
-            "domain": "Truyền hình Mua sắm & Thương mại Điện tử Khối lượng lớn",
+            "role": "Senior Designer Hệ thống TMĐT & Đồ họa Phát sóng",
+            "domain": "Thương mại Điện tử Khối lượng lớn & Phát sóng Truyền hình",
             "stack": [
-              "Broadcast Motion Graphics",
-              "After Effects",
-              "Packaging Standards",
-              "E-Commerce UI"
+              "UI TMĐT Mô-đun",
+              "Template Motion Phát sóng",
+              "Quy chuẩn Bao bì Đa SKU"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/vgs-shop",
             "bullets": [
-              "<strong>100+ Landing Page TMĐT Tỷ lệ Chuyển đổi cao:</strong> Thiết kế và triển khai hơn 100 giao diện web tối ưu bán hàng (vgsshop.vn), đóng góp vào mức tăng trưởng doanh số chiến dịch được ghi nhận tới 30%.",
-              "<strong>Đồ họa Chuyển động Phát sóng Truyền hình:</strong> Sản xuất đồ họa quảng cáo lên sóng, thanh thông tin truyền hình thương mại và gói hình ảnh bán hàng theo tiến độ phát sóng hàng ngày.",
-              "<strong>Chuẩn hóa Bao bì Bán lẻ Khối lượng lớn:</strong> Chuẩn hóa khuôn bế bao bì đa SKU, quy cách hoàn thiện in ấn và hướng dẫn đóng gói vật lý cho nhiều dòng sản phẩm tiêu dùng."
+              "<strong>100+ Landing Page Tối ưu Chuyển đổi:</strong> Chuẩn hóa các mẫu bố cục web tái sử dụng trên hơn 100 trang bán hàng (vgsshop.vn), góp phần tăng trưởng doanh số chiến dịch được ghi nhận tới 30%.",
+              "<strong>Gói Đồ họa Phát sóng Theo Khung mẫu:</strong> Sản xuất đồ họa khuyến mãi lên sóng và thanh thông tin truyền hình thương mại dưới áp lực tiến độ phát sóng hằng ngày nhờ cấu trúc motion dạng module.",
+              "<strong>Chuẩn hóa Bao bì Đa SKU:</strong> Đồng bộ hóa khuôn bế (dieline), quy cách in ấn và hướng dẫn đóng gói vật lý cho hàng loạt dòng sản phẩm tiêu dùng."
             ]
           },
           {
             "id": "client-australia-experiences",
             "timeframe": "08/2025 – 12/2025",
             "title": "AUSTRALIA EXPERIENCES",
-            "role": "Chuyên viên Đồ họa Chuyển động & Nhận diện Thương hiệu (Hợp đồng)",
-            "domain": "Du lịch Trải nghiệm & Sản xuất Nội dung Social Tốc độ cao",
+            "role": "Chuyên viên Hệ thống Motion & Nhận diện Thương hiệu (Hợp đồng)",
+            "domain": "Sản xuất Nội dung Social Tốc độ cao & Thương hiệu Du lịch",
             "stack": [
-              "DaVinci Resolve",
-              "After Effects",
-              "CapCut Studio",
-              "Social Brand Architecture"
+              "Template Motion Mô-đun",
+              "Quy trình Phân loại Tư liệu",
+              "DaVinci Resolve & After Effects"
             ],
             "case_url": "https://thuy-vu-designer.framer.website/work/australia-experiences",
             "bullets": [
-              "<strong>Nhận diện Thương hiệu Du lịch Toàn diện:</strong> Xây dựng từ đầu bộ nhận diện thị giác hiện đại, bảng màu và hệ thống bố cục mạng xã hội cho các doanh nghiệp dịch vụ lưu trú tại Sydney.",
-              "<strong>Quay vòng Video Chuyển động Siêu tốc 4 Giờ:</strong> Xử lý 2GB–10GB tư liệu thô đa góc máy mỗi dự án để dựng, chỉnh màu và xuất video short-form sống động trong khung bàn giao 4 giờ.",
-              "<strong>Quy trình Hậu kỳ Đa công cụ:</strong> Kết hợp DaVinci Resolve (chỉnh màu), After Effects (typography chuyển động) và CapCut (nhịp dựng nhanh) nhằm tối đa hóa tương tác trên TikTok, Instagram và YouTube."
+              "<strong>Quy trình Đóng gói 4 Giờ Bằng Template:</strong> Phân loại 2GB–10GB tư liệu thô đa góc máy mỗi dự án và đẩy vào hệ thống khung mẫu dựng sẵn để xuất video social hoàn chỉnh trong khung thời gian 4 giờ.",
+              "<strong>Hệ thống Nhận diện Social Khả mở:</strong> Xây dựng từ đầu bộ nhận diện, bảng màu và hệ lưới bố cục mạng xã hội tái sử dụng được cho các doanh nghiệp lưu trú tại Sydney.",
+              "<strong>Hậu kỳ Đa công cụ Tối ưu Tốc độ:</strong> Kết hợp luồng chỉnh màu trên DaVinci Resolve với các mẫu typography chuyển động trên After Effects để xuất bản đa kênh TikTok, Instagram và YouTube."
             ]
           }
         ]
