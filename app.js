@@ -525,7 +525,7 @@
         "telemetry": "HỆ THỐNG // ĐỊNH DANH // 2026.V3",
         "name": "VŨ THU THỦY",
         "full_name": "Vũ Thu Thủy (Thuy Vu)",
-        "role": "Lead Creative Technologist (Sản phẩm số & Design Systems)",
+        "role": "Lead Creative Technologist (Product & Design Systems)",
         "specializations": "Sản phẩm số & WebGL • Hệ thống Đồ họa, Motion & UI Khả mở • Pipeline Python / AI Mô-đun",
         "experience_badge": "9+ NĂM KINH NGHIỆM // TỪ 2016",
         "summary": "9+ năm trực tiếp thiết kế và xây dựng hệ thống sản xuất đồ họa, UI và motion khối lượng lớn (500+ ấn phẩm tài chính, 100+ landing page TMĐT, 200+ video quảng cáo) song song với phát triển sản phẩm số tương tác. Từ giai đoạn chuẩn hóa master grid, bộ khung mẫu và xử lý hàng loạt trước khi có AI, đến việc đóng gói các quy luật đó thành Figma Design Systems, script Python/FastAPI, pipeline AI mô-đun (n8n/Dify), Remotion Video-as-Code và WebGL 60 FPS—rút ngắn 98% độ trễ xử lý tài nguyên và triệt tiêu chi phí render cloud.",
