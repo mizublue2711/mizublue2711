@@ -333,8 +333,8 @@
               "title": "AUTONOMOUS MEDIA & TOOLING",
               "nodes": [
                 {
-                  "title": "E2E AI-Image PIM Automation Pipeline",
-                  "desc": "Multi-model PIM pipeline utilizing Python FastAPI, FLUX rendering, Gemini Flash physical triage, and Claude Sonnet aesthetic validation; slashes image turnaround times by 75% on Cloudflare R2.",
+                  "title": "Automated Media & Campaign Engine (AI Images, Auto-Banners & Video Ads)",
+                  "desc": "Built an end-to-end production pipeline that cut product image prep from 3–5 mins to 1–3 secs (98% faster, -70% AI cost), automated 11 ad banner sizes (EN/KO/VI) into 1-click .zip exports, and shrank multi-ratio video campaign production from 3 days to ~2 hours (with 5–10 min A/B variations).",
                   "url": "https://thuy-vu-designer.framer.website/work/e2e-ai-image-pim-automation"
                 },
                 {
@@ -358,6 +358,11 @@
                   "title": "The Deer Project (Eco-Packaging Dielines)",
                   "desc": "Structural packaging engineering featuring load-bearing curved corners and interlocking glue-free die-cuts across 5 custom fast-food geometries.",
                   "url": "https://thuy-vu-designer.framer.website/work/the-deer-project"
+                },
+                {
+                  "title": "Automated Packaging Foundry (13 Product Lines — Pre-Press & 3D Box Studio)",
+                  "desc": "Built an automated pre-press and 3D box-preview tool to rebrand 13 appliance packaging sets (Gift Box, Carton, Manual) without opening InDesign—automating logo/margin fixes, passing 4 print checks (0 errors), and letting clients fold 3D boxes live in the browser.",
+                  "url": "https://thuy-vu-designer.framer.website/work/automated-packaging-foundry"
                 }
               ]
             }
@@ -834,8 +839,8 @@
               "title": "TỰ ĐỘNG HÓA MEDIA & CÔNG CỤ",
               "nodes": [
                 {
-                  "title": "E2E AI-Image PIM Automation Pipeline",
-                  "desc": "Pipeline PIM đa mô hình kết hợp Python FastAPI, FLUX render, sàng lọc vật lý bằng Gemini Flash và kiểm định thẩm mỹ Claude Sonnet; giảm 75% thời gian xử lý ảnh trên Cloudflare R2.",
+                  "title": "Automated Media & Campaign Engine (AI Images, Auto-Banners & Video Ads)",
+                  "desc": "Xây dựng quy trình tự động rút ngắn xử lý ảnh sản phẩm từ 3–5 phút xuống 1–3 giây (nhanh hơn 98%, giảm 70% chi phí AI), xuất 11 kích thước banner (EN/KO/VI) chỉ với 1 cú click, và rút thời gian làm chiến dịch video đa tỷ lệ từ 3 ngày xuống ~2 giờ (tạo biến thể A/B trong 5–10 phút).",
                   "url": "https://thuy-vu-designer.framer.website/work/e2e-ai-image-pim-automation"
                 },
                 {
@@ -859,6 +864,11 @@
                   "title": "The Deer Project (Eco-Packaging Dielines)",
                   "desc": "Kỹ thuật hóa cấu trúc bao bì sinh thái với góc bo cong chịu lực và ngàm khóa gài không keo dán trên 5 hình khối đồ ăn nhanh riêng biệt.",
                   "url": "https://thuy-vu-designer.framer.website/work/the-deer-project"
+                },
+                {
+                  "title": "Automated Packaging Foundry (13 Product Lines — Pre-Press & 3D Box Studio)",
+                  "desc": "Xây dựng công cụ tự động chuyển đổi nhận diện cho 13 bộ bao bì gia dụng (Hộp quà, Thùng carton, Sách hướng dẫn) không cần mở InDesign—tự động thay logo, căn lề, vượt qua 4 bước kiểm lỗi in ấn (0 lỗi) và cho phép khách gấp mở hộp 3D trực tiếp trên web.",
+                  "url": "https://thuy-vu-designer.framer.website/work/automated-packaging-foundry"
                 }
               ]
             }
